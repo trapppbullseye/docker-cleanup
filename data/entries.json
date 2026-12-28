@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "docker build -t app:dev .",
+    "slug": "01-docker-build-t-app-dev",
+    "body": "build an image from the Dockerfile",
+    "meta": {
+      "command": "docker build -t app:dev .",
+      "what it does": "build an image from the Dockerfile"
+    }
+  },
+  {
+    "id": 2,
+    "title": "docker run -it --rm app:dev sh",
+    "slug": "02-docker-run-it-rm-app-dev-sh",
+    "body": "throwaway interactive container",
+    "meta": {
+      "command": "docker run -it --rm app:dev sh",
+      "what it does": "throwaway interactive container"
+    }
+  },
+  {
+    "id": 3,
+    "title": "docker run -d -p 8080:80 --name web nginx",
+    "slug": "03-docker-run-d-p-8080-80-name-web-nginx",
+    "body": "background container with a port",
+    "meta": {
+      "command": "docker run -d -p 8080:80 --name web nginx",
+      "what it does": "background container with a port"
+    }
+  },
+  {
+    "id": 4,
+    "title": "docker ps -a",
+    "slug": "04-docker-ps-a",
+    "body": "every container, running or not",
+    "meta": {
+      "command": "docker ps -a",
+      "what it does": "every container, running or not"
+    }
+  },
+  {
+    "id": 5,
+    "title": "docker images",
+    "slug": "05-docker-images",
+    "body": "local image inventory with sizes",
+    "meta": {
+      "command": "docker images",
+      "what it does": "local image inventory with sizes"
+    }
+  },
+  {
+    "id": 6,
+    "title": "docker logs -f --tail 100 web",
+    "slug": "06-docker-logs-f-tail-100-web",
+    "body": "follow recent container logs",
+    "meta": {
+      "command": "docker logs -f --tail 100 web",
+      "what it does": "follow recent container logs"
+    }
+  },
+  {
+    "id": 7,
+    "title": "docker exec -it web sh",
+    "slug": "07-docker-exec-it-web-sh",
+    "body": "shell into a running container",
+    "meta": {
+      "command": "docker exec -it web sh",
+      "what it does": "shell into a running container"
+    }
+  },
+  {
+    "id": 8,
+    "title": "docker inspect web",
+    "slug": "08-docker-inspect-web",
+    "body": "full JSON metadata for a container",
+    "meta": {
+      "command": "docker inspect web",
+      "what it does": "full JSON metadata for a container"
+    }
+  },
+  {
+    "id": 9,
+    "title": "docker stats --no-stream",
+    "slug": "09-docker-stats-no-stream",
+    "body": "cpu and memory snapshot",
+    "meta": {
+      "command": "docker stats --no-stream",
+      "what it does": "cpu and memory snapshot"
+    }
+  },
+  {
+    "id": 10,
+    "title": "docker stop web",
+    "slug": "10-docker-stop-web",
+    "body": "graceful shutdown (SIGTERM)",
+    "meta": {
+      "command": "docker stop web",
+      "what it does": "graceful shutdown (SIGTERM)"
+    }
+  },
+  {
+    "id": 11,
+    "title": "docker rm -f web",
+    "slug": "11-docker-rm-f-web",
+    "body": "force remove a container",
+    "meta": {
+      "command": "docker rm -f web",
+      "what it does": "force remove a container"
+    }
+  },
+  {
+    "id": 12,
+    "title": "docker image prune -a",
+    "slug": "12-docker-image-prune-a",
+    "body": "delete unused images",
+    "meta": {
+      "command": "docker image prune -a",
+      "what it does": "delete unused images"
+    }
+  },
+  {
+    "id": 13,
+    "title": "docker system df",
+    "slug": "13-docker-system-df",
+    "body": "disk used by images, volumes, cache",
+    "meta": {
+      "command": "docker system df",
+      "what it does": "disk used by images, volumes, cache"
+    }
+  },
+  {
+    "id": 14,
+    "title": "docker network ls",
+    "slug": "14-docker-network-ls",
+    "body": "list user-defined networks",
+    "meta": {
+      "command": "docker network ls",
+      "what it does": "list user-defined networks"
+    }
+  },
+  {
+    "id": 15,
+    "title": "docker network create backend",
+    "slug": "15-docker-network-create-backend",
+    "body": "isolated bridge network",
+    "meta": {
+      "command": "docker network create backend",
+      "what it does": "isolated bridge network"
+    }
+  },
+  {
+    "id": 16,
+    "title": "docker volume create data",
+    "slug": "16-docker-volume-create-data",
+    "body": "named persistent volume",
+    "meta": {
+      "command": "docker volume create data",
+      "what it does": "named persistent volume"
+    }
+  },
+  {
+    "id": 17,
+    "title": "docker cp web:/etc/nginx/nginx.conf .",
+    "slug": "17-docker-cp-web-etc-nginx-nginx-conf",
+    "body": "pull a file out of a container",
+    "meta": {
+      "command": "docker cp web:/etc/nginx/nginx.conf .",
+      "what it does": "pull a file out of a container"
+    }
+  },
+  {
+    "id": 18,
+    "title": "docker save app:dev -o app.tar",
+    "slug": "18-docker-save-app-dev-o-app-tar",
+    "body": "export an image for offline use",
+    "meta": {
+      "command": "docker save app:dev -o app.tar",
+      "what it does": "export an image for offline use"
+    }
+  },
+  {
+    "id": 19,
+    "title": "docker load -i app.tar",
+    "slug": "19-docker-load-i-app-tar",
+    "body": "import a saved image",
+    "meta": {
+      "command": "docker load -i app.tar",
+      "what it does": "import a saved image"
+    }
+  },
+  {
+    "id": 20,
+    "title": "docker compose up -d --build",
+    "slug": "20-docker-compose-up-d-build",
+    "body": "rebuild and start the whole stack",
+    "meta": {
+      "command": "docker compose up -d --build",
+      "what it does": "rebuild and start the whole stack"
+    }
+  }
+]

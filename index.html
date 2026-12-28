@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>docker-cleanup</title>
+<meta name="description" content="Clean unused Docker images volumes networks">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header><h1>docker-cleanup</h1>
+<p class="sub">Clean unused Docker images volumes networks &middot; 20 entries</p></header>
+<main><input id="q" type="search" placeholder="filter 20 entries...">
+<div class="grid">
+<article class="card" data-entry="docker build -t app:dev . build an image from the dockerfile"><h2><a href="entries/01-docker-build-t-app-dev.html">docker build -t app:dev .</a></h2><p>build an image from the Dockerfile</p></article>
+<article class="card" data-entry="docker run -it --rm app:dev sh throwaway interactive container"><h2><a href="entries/02-docker-run-it-rm-app-dev-sh.html">docker run -it --rm app:dev sh</a></h2><p>throwaway interactive container</p></article>
+<article class="card" data-entry="docker run -d -p 8080:80 --name web nginx background container with a port"><h2><a href="entries/03-docker-run-d-p-8080-80-name-web-nginx.html">docker run -d -p 8080:80 --name web nginx</a></h2><p>background container with a port</p></article>
+<article class="card" data-entry="docker ps -a every container, running or not"><h2><a href="entries/04-docker-ps-a.html">docker ps -a</a></h2><p>every container, running or not</p></article>
+<article class="card" data-entry="docker images local image inventory with sizes"><h2><a href="entries/05-docker-images.html">docker images</a></h2><p>local image inventory with sizes</p></article>
+<article class="card" data-entry="docker logs -f --tail 100 web follow recent container logs"><h2><a href="entries/06-docker-logs-f-tail-100-web.html">docker logs -f --tail 100 web</a></h2><p>follow recent container logs</p></article>
+<article class="card" data-entry="docker exec -it web sh shell into a running container"><h2><a href="entries/07-docker-exec-it-web-sh.html">docker exec -it web sh</a></h2><p>shell into a running container</p></article>
+<article class="card" data-entry="docker inspect web full json metadata for a container"><h2><a href="entries/08-docker-inspect-web.html">docker inspect web</a></h2><p>full JSON metadata for a container</p></article>
+<article class="card" data-entry="docker stats --no-stream cpu and memory snapshot"><h2><a href="entries/09-docker-stats-no-stream.html">docker stats --no-stream</a></h2><p>cpu and memory snapshot</p></article>
+<article class="card" data-entry="docker stop web graceful shutdown (sigterm)"><h2><a href="entries/10-docker-stop-web.html">docker stop web</a></h2><p>graceful shutdown (SIGTERM)</p></article>
+<article class="card" data-entry="docker rm -f web force remove a container"><h2><a href="entries/11-docker-rm-f-web.html">docker rm -f web</a></h2><p>force remove a container</p></article>
+<article class="card" data-entry="docker image prune -a delete unused images"><h2><a href="entries/12-docker-image-prune-a.html">docker image prune -a</a></h2><p>delete unused images</p></article>
+<article class="card" data-entry="docker system df disk used by images, volumes, cache"><h2><a href="entries/13-docker-system-df.html">docker system df</a></h2><p>disk used by images, volumes, cache</p></article>
+<article class="card" data-entry="docker network ls list user-defined networks"><h2><a href="entries/14-docker-network-ls.html">docker network ls</a></h2><p>list user-defined networks</p></article>
+<article class="card" data-entry="docker network create backend isolated bridge network"><h2><a href="entries/15-docker-network-create-backend.html">docker network create backend</a></h2><p>isolated bridge network</p></article>
+<article class="card" data-entry="docker volume create data named persistent volume"><h2><a href="entries/16-docker-volume-create-data.html">docker volume create data</a></h2><p>named persistent volume</p></article>
+<article class="card" data-entry="docker cp web:/etc/nginx/nginx.conf . pull a file out of a container"><h2><a href="entries/17-docker-cp-web-etc-nginx-nginx-conf.html">docker cp web:/etc/nginx/nginx.conf .</a></h2><p>pull a file out of a container</p></article>
+<article class="card" data-entry="docker save app:dev -o app.tar export an image for offline use"><h2><a href="entries/18-docker-save-app-dev-o-app-tar.html">docker save app:dev -o app.tar</a></h2><p>export an image for offline use</p></article>
+<article class="card" data-entry="docker load -i app.tar import a saved image"><h2><a href="entries/19-docker-load-i-app-tar.html">docker load -i app.tar</a></h2><p>import a saved image</p></article>
+<article class="card" data-entry="docker compose up -d --build rebuild and start the whole stack"><h2><a href="entries/20-docker-compose-up-d-build.html">docker compose up -d --build</a></h2><p>rebuild and start the whole stack</p></article>
+</div></main>
+<footer>MIT licensed. No tracking, no dependencies.</footer>
+<script src="assets/app.js"></script></body></html>
